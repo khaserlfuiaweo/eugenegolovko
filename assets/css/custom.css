@@ -24,7 +24,7 @@ table td:first-child { width: 40%; color: #787878; }
 
 /* Long, thin picture across the full width */
 .thumb.strip img { aspect-ratio: 7 / 2; }
-.thumb video[src*="small-rocket"] { object-position: 50% 0; }
+.thumb video[src*="small-rocket"], .thumb video[src*="i3-mega/printing"] { object-position: 50% 0; }
 
 /* Home page: with an odd number of projects, the first one goes full width so the grid has no gap */
 #work .work-item:first-child:nth-last-child(odd) { width: 100%; }
