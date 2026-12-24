@@ -1,0 +1,44 @@
+/* Small additions on top of the Strata template (main.css is unchanged). */
+
+/* Same crop for every thumbnail; CAD renders are shown whole on white */
+.thumb img, .thumb video { display: block; width: 100%; aspect-ratio: 370 / 217; object-fit: cover; }
+.thumb.tall img, .thumb.tall video { aspect-ratio: 3 / 4; }
+.thumb.wide img { aspect-ratio: 16 / 9; }
+.thumb.view img { background: #fff; object-fit: contain; border: solid 2px #efefef; }
+
+.work-item h3 a { border-bottom: 0; color: inherit; }
+#two .work-item h3 { font-weight: 400; }
+table td:first-child { width: 40%; color: #787878; }
+
+/* No gray tint over the pictures, so render backgrounds stay white */
+.image.thumb:before, body.is-touch .image.thumb:before { opacity: 0 !important; }
+.thumb video { border-radius: 0.35em; }
+.thumb img[src*="ender-mercury"] { object-position: 50% 12%; }
+
+/* Darker body text than the template's light gray, for readability */
+#main { color: #6a6a6a; }
+#main h2, #main h3, #main h3 a { color: #3f3f3f; }
+
+/* Email address next to its icon */
+.icons .address { margin-left: 0.5em; font-family: "Source Sans Pro", Helvetica, sans-serif; font-weight: 400; }
+
+/* Long, thin picture across the full width */
+.thumb.strip img { aspect-ratio: 7 / 2; }
+.thumb video[src*="small-rocket"] { object-position: 50% 0; }
+
+/* Home page: with an odd number of projects, the first one goes full width so the grid has no gap */
+#work .work-item:first-child:nth-last-child(odd) { width: 100%; }
+@media screen and (min-width: 481px) {
+	#work .work-item:first-child:nth-last-child(odd) .thumb img { aspect-ratio: 16 / 9; }
+}
+
+/* Links inside paragraphs: darker than the template's pale green, for readability */
+#main p a { color: #1f7d63; }
+
+/* The name in the sidebar links home, without looking like a link */
+#header h1 a { color: inherit; border-bottom: 0; text-decoration: none; }
+
+/* Link back to the home page, in the sidebar of each project page */
+#header .back { margin: 1.5em 0 0 0; }
+#header .back a { display: inline-block; padding: 0.5em 0; color: #fff; border-bottom: 0; }
+#header .back a:hover, #header .back a:focus-visible { text-decoration: underline; }
