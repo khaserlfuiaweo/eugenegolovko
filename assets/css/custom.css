@@ -14,6 +14,8 @@ table td:first-child { width: 40%; color: #787878; }
 .image.thumb:before, body.is-touch .image.thumb:before { opacity: 0 !important; }
 .thumb video { border-radius: 0.35em; }
 .thumb img[src*="ender-mercury"] { object-position: 50% 12%; }
+.thumb img[src*="clock-v2/front"] { object-position: 50% 40%; }
+.thumb img[src*="clock-v2/back"] { object-position: 57% 50%; }
 
 /* Darker body text than the template's light gray, for readability */
 #main { color: #6a6a6a; }
