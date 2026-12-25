@@ -10,7 +10,7 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="assets/css/custom.css?v=8" />
+		<link rel="stylesheet" href="assets/css/custom.css?v=12" />
 	</head>
 	<body class="is-preload">
 
@@ -25,26 +25,62 @@
 		<!-- Main -->
 			<div id="main">
 
-				<!-- One -->
-					<section id="one">
+				<!-- The story: each step has its text and a picture side by side. Click a picture to see it full size. -->
+					<section id="two">
 						<header class="major">
 							<h2>Ender 5 Plus Mercury One.1 Conversion</h2>
 						</header>
-						<p>I converted my Creality Ender 5 Plus to CoreXY with the Zero G Mercury One.1 kit. I swapped the stock gantry for a CoreXY one that runs on linear rails, with two motors at the back corners of the frame.</p>
-						<p>I printed the conversion parts in green and teal, and kept the original frame and bed.</p>
-					</section>
-
-				<!-- Two: pictures. Click one to see it full size. -->
-					<section id="two">
-						<h2>Pictures</h2>
-						<div class="row">
-							<article class="col-6 col-12-xsmall work-item">
+						<div class="step">
+							<div class="words">
+								<h3>A used Ender 5 Plus</h3>
+								<p>I got this Creality Ender 5 Plus used for $200 in February 2025 and converted it to CoreXY with the ZeroG Mercury One.1. Mostly I just wanted a fun project, but I also wanted the printer to be faster and more reliable. It's my first CoreXY printer with linear rails.</p>
+							</div>
+							<article class="work-item">
+								<a href="images/ender-mercury/original.jpg" class="image fit thumb tall"><img src="images/ender-mercury/original.jpg" alt="The Ender 5 Plus before the conversion, with its black frame, stock gantry, and red printhead" /></a>
+								<h3>The original Ender 5 Plus.</h3>
+							</article>
+						</div>
+						<div class="step">
+							<div class="words">
+								<h3>The conversion</h3>
+								<p>All of the Mercury One.1 parts are ASA, printed in green and teal on a QIDI X-Plus 3. ZeroG designed them, and I used them as is. The stock gantry is gone, but the frame and bed are still the original ones, plus some 3D printed frame braces I added. It took me a few months, with some long breaks in between.</p>
+								<ul class="actions">
+									<li><a href="https://zerog.one" class="button" target="_blank" rel="noopener">ZeroG website</a></li>
+								</ul>
+							</div>
+							<article class="work-item">
 								<a href="images/ender-mercury/printer.webp" class="image fit thumb tall"><img src="images/ender-mercury/printer.webp" alt="Top-down view of the converted Ender 5 Plus with a CoreXY gantry on linear rails and green and teal printed parts" /></a>
 								<h3>Top view of the new CoreXY gantry on linear rails.</h3>
 							</article>
-							<article class="col-6 col-12-xsmall work-item">
+						</div>
+						<div class="step">
+							<div class="words">
+								<h3>Toolhead and electronics</h3>
+								<p>The toolhead is an EVA 2.4 with an Orbiter v2 extruder and a filament sensor. It has a BTT EBB36 board that runs the extruder and connects over CAN bus through a BTT U2C. The X, Y, and two Z motors run off an SKR Mini E3 V3, and the whole thing runs Klipper. I picked the Klicky probe mainly because it seemed cool, and it's the most reliable probe I've ever used.</p>
+							</div>
+							<article class="work-item">
+								<a href="images/ender-mercury/electronics.jpg" class="image fit thumb tall"><img src="images/ender-mercury/electronics.jpg" alt="Two power supplies, a control board, a Raspberry Pi, and smaller boards on rails in the bottom of the frame, with green and teal printed parts" /></a>
+								<h3>The electronics in the frame, before wiring.</h3>
+							</article>
+						</div>
+						<div class="step">
+							<div class="words">
+								<h3>Fixing the CAN bus</h3>
+								<p>CAN bus was the hardest part. It kept randomly losing communication. I suspected a bad crimp and redid it, but the problem came back. The real cause was a short inside the wire, which took me something like a week or two to find. I also had to change the CAN transmit queue length, which was 10 instead of 1024. Now it works great.</p>
+							</div>
+							<article class="work-item">
 								<span class="image fit thumb tall"><video src="images/ender-mercury/printing.mp4" autoplay muted loop playsinline aria-label="The converted printer laying down an orange print"></video></span>
-								<h3>First prints after the conversion.</h3>
+								<h3>First prints in December 2025.</h3>
+							</article>
+						</div>
+						<div class="step">
+							<div class="words">
+								<h3>What's next</h3>
+								<p>I'm not done with it yet. The TZ V6 hotend wasn't reliable, so I'm swapping it out for a Rapido.</p>
+							</div>
+							<article class="work-item">
+								<span class="image fit thumb tall"><video src="images/ender-mercury/printing-2026.mp4" autoplay muted loop playsinline aria-label="The converted printer printing small orange parts"></video></span>
+								<h3>Printing in June 2026.</h3>
 							</article>
 						</div>
 					</section>
@@ -55,12 +91,19 @@
 						<div class="table-wrapper">
 							<table>
 								<tbody>
-									<tr><td>Date</td><td>Winter 2025</td></tr>
-									<tr><td>Status</td><td>Finished</td></tr>
+									<tr><td>Date</td><td>February 2025 to now</td></tr>
+									<tr><td>Status</td><td>Work in progress, swapping the hotend</td></tr>
 									<tr><td>Base printer</td><td>Creality Ender 5 Plus</td></tr>
-									<tr><td>Conversion</td><td>Zero G Mercury One.1</td></tr>
+									<tr><td>Conversion</td><td>ZeroG Mercury One.1</td></tr>
 									<tr><td>Kinematics</td><td>CoreXY</td></tr>
 									<tr><td>Motion</td><td>Linear rails</td></tr>
+									<tr><td>Toolhead</td><td>EVA 2.4</td></tr>
+									<tr><td>Hotend</td><td>TZ V6, being swapped for a Rapido</td></tr>
+									<tr><td>Extruder</td><td>Orbiter v2 with filament sensor</td></tr>
+									<tr><td>Bed probe</td><td>Klicky</td></tr>
+									<tr><td>Boards</td><td>SKR Mini E3 V3, BTT EBB36, and BTT U2C (CAN bus)</td></tr>
+									<tr><td>Firmware</td><td>Klipper</td></tr>
+									<tr><td>Printed parts</td><td>ASA, printed on a QIDI X-Plus 3</td></tr>
 								</tbody>
 							</table>
 						</div>

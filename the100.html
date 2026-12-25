@@ -10,7 +10,7 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="assets/css/custom.css?v=8" />
+		<link rel="stylesheet" href="assets/css/custom.css?v=12" />
 	</head>
 	<body class="is-preload">
 
@@ -25,31 +25,37 @@
 		<!-- Main -->
 			<div id="main">
 
-				<!-- One -->
-					<section id="one">
+				<!-- The story: each step has its text and a picture side by side. Click a picture to see it full size. -->
+					<section id="two">
 						<header class="major">
 							<h2>THE 100 3D Printer</h2>
 						</header>
-						<p>THE 100 is an open-source 3D printer designed by Matt (MSzturc). Almost the entire frame is 3D printed, and it's meant to be one of the fastest printers with a printed frame.</p>
-						<p>I printed the parts, put it together, and tuned it with Klipper's input shaper. The resonance graphs for both axes are below.</p>
-						<ul class="actions">
-							<li><a href="https://www.printables.com/model/572689-the-100-the-fastest-3d-printer-based-on-a-printed-" class="button" target="_blank" rel="noopener">THE 100 on Printables</a></li>
-							<li><a href="https://github.com/MSzturc/the100" class="button" target="_blank" rel="noopener">Source on GitHub</a></li>
-						</ul>
-					</section>
-
-				<!-- Two: pictures. Click one to see it full size. -->
-					<section id="two">
-						<h2>Pictures</h2>
-						<div class="row">
-							<article class="col-6 col-12-xsmall work-item">
+						<div class="step">
+							<div class="words">
+								<h3>The printer</h3>
+								<p>THE 100 is an open-source 3D printer designed by Matt (MSzturc). Almost the entire frame is 3D printed, and it's meant to be one of the fastest printers with a printed frame.</p>
+								<ul class="actions">
+									<li><a href="https://www.printables.com/model/572689-the-100-the-fastest-3d-printer-based-on-a-printed-" class="button" target="_blank" rel="noopener">THE 100 on Printables</a></li>
+									<li><a href="https://github.com/MSzturc/the100" class="button" target="_blank" rel="noopener">Source on GitHub</a></li>
+								</ul>
+							</div>
+							<article class="work-item">
 								<a href="images/the100/printer.jpg" class="image fit thumb tall"><img src="images/the100/printer.jpg" alt="Top-down view of THE 100 printer with its black printed frame, steel rods, and an Elegoo filament spool behind it" /></a>
 								<h3>Top view of the finished printer.</h3>
 							</article>
-							<article class="col-6 col-12-xsmall work-item">
+						</div>
+						<div class="step">
+							<div class="words">
+								<h3>Building and tuning it</h3>
+								<p>I printed the parts, put it together, and tuned it with Klipper's input shaper. The resonance graphs for both axes are below.</p>
+							</div>
+							<article class="work-item">
 								<span class="image fit thumb tall"><video src="images/the100/printing.mp4" autoplay muted loop playsinline aria-label="THE 100 printer moving at high speed"></video></span>
 								<h3>THE 100 running.</h3>
 							</article>
+						</div>
+						<h3 class="group">Input shaper graphs</h3>
+						<div class="row">
 							<article class="col-6 col-12-xsmall work-item">
 								<a href="images/the100/shaper-x.webp" class="image fit thumb tall view"><img src="images/the100/shaper-x.webp" alt="Klippain input shaper graph for the X axis, with a resonance peak near 112 Hz and MZV at 110.8 Hz recommended" /></a>
 								<h3>X axis: resonance peak near 112 Hz, MZV shaper at 110.8 Hz.</h3>
