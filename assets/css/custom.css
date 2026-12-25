@@ -38,10 +38,10 @@ table td:first-child { width: 40%; color: #787878; }
 /* The name in the sidebar links home, without looking like a link */
 #header h1 a { color: inherit; border-bottom: 0; text-decoration: none; }
 
-/* Link back to the home page, in the sidebar of each project page */
-#header .back { margin: 1.5em 0 0 0; }
-#header .back a { display: inline-block; padding: 0.5em 0; color: #fff; border-bottom: 0; }
-#header .back a:hover, #header .back a:focus-visible { text-decoration: underline; }
+/* Button back to the home page, in the sidebar of each project page: the site's normal button in light colors */
+#header .back { margin: 2em 0 0 0; }
+#header .back .button { border-color: rgba(255, 255, 255, 0.35); color: #fff !important; }
+#header .back .button:hover, #header .back .button:focus-visible { border-color: #fff; background-color: rgba(255, 255, 255, 0.1); }
 
 /* Project story: text and picture side by side, switching sides each step */
 .step { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3em; align-items: center; margin: 0 0 3.5em 0; }

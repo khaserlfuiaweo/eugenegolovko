@@ -10,7 +10,7 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="assets/css/custom.css?v=12" />
+		<link rel="stylesheet" href="assets/css/custom.css?v=13" />
 	</head>
 	<body class="is-preload">
 
@@ -18,7 +18,7 @@
 			<header id="header">
 				<div class="inner">
 					<h1><a href="index.html"><strong>I'm Eugene Golovko.</strong></a> I design and build mechanical projects in the Bay Area.</h1>
-					<p class="back"><a href="index.html"><span aria-hidden="true">&larr;</span> All projects</a></p>
+					<p class="back"><a href="index.html" class="button">All projects</a></p>
 				</div>
 			</header>
 
@@ -33,7 +33,7 @@
 						<div class="step">
 							<div class="words">
 								<h3>The gearbox</h3>
-								<p>A custom cycloidal gearbox, with cycloid Delrin lobes, fully machined on a Haas Super Mini Mill. This project is still in progress.</p>
+								<p>This is a custom gearbox I'm making just for fun. It runs off a NEMA 23 motor. I designed it in Onshape and I'm machining it on a Haas Super Mini Mill, with the CAM done in Fusion.</p>
 							</div>
 							<article class="work-item">
 								<a href="images/cycloidal/render.png" class="image fit thumb tall view"><img src="images/cycloidal/render.png" alt="CAD render of the cycloidal gearbox mounted on a NEMA 23 motor" /></a>
@@ -42,13 +42,23 @@
 						</div>
 						<div class="step">
 							<div class="words">
-								<h3>Motor and materials</h3>
-								<p>It's driven by a NEMA 23 motor. All of the parts will be machined out of aluminum except the bearings, the pins, and the cycloidal lobes, which will be Delrin.</p>
+								<h3>How it works</h3>
+								<p>The motor spins an eccentric that's 0.064" off center, which pushes two Delrin cycloidal discs around a ring of 17 steel pins. The discs have 16 lobes each, so it's a 16:1 reduction. Every machined part is aluminum except for the Delrin lobes.</p>
 							</div>
 							<article class="work-item">
 								<a href="images/cycloidal/section.png" class="image fit thumb tall view"><img src="images/cycloidal/section.png" alt="Section view of the gearbox showing the bearings, cycloidal lobes, and pins" /></a>
 								<h3>Section view of the cycloid.</h3>
 							</article>
+						</div>
+						<div class="step">
+							<div class="words">
+								<h3>The eccentric adapter</h3>
+								<p>I went through three designs for the adapter that goes on the input shaft. The second one only had a 0.040" wall, which was too thin, so I went from a 1/2" hex shaft down to 3/8". That got the wall up to 0.112".</p>
+							</div>
+							<div class="words">
+								<h3>The top plate</h3>
+								<p>I cut OP 1 in hard jaws. I faced the stock, cut the outside and the center bore, then drilled and reamed the 17 pin holes. That leaves a thin round disc with nothing flat to clamp on, so for OP 2 I'm using soft jaws that grip the outside.</p>
+							</div>
 						</div>
 						<h3 class="group">Machining the main body</h3>
 						<div class="row">
@@ -84,6 +94,16 @@
 								<h3>Output stage with bearings installed.</h3>
 							</article>
 						</div>
+						<div class="step">
+							<div class="words">
+								<h3>What went wrong</h3>
+								<p>In OP 1 of the main body, a tap broke on the very last hole because the chips were coming out long and stringy. For OP 2 I lowered the RPM and used peck tapping, and that fixed it. The face of the top plate also came out rough. I was running the finishing pass at 134 inches per minute, which was too fast, so I lowered it to 49.</p>
+							</div>
+							<div class="words">
+								<h3>Where it's at now</h3>
+								<p>The main body and output stage are done, and so is OP 1 of the top plate. I'm working on OP 2 now, along with the CAM for the eccentric adapter.</p>
+							</div>
+						</div>
 					</section>
 
 				<!-- Three -->
@@ -95,9 +115,15 @@
 									<tr><td>Date</td><td>Fall 2026</td></tr>
 									<tr><td>Status</td><td>In progress</td></tr>
 									<tr><td>Motor</td><td>NEMA 23</td></tr>
+									<tr><td>Gear ratio</td><td>16:1 (calculated)</td></tr>
 									<tr><td>Gearbox parts</td><td>Machined aluminum</td></tr>
-									<tr><td>Cycloidal lobes</td><td>Delrin</td></tr>
+									<tr><td>Cycloidal discs</td><td>Two, Delrin, 16 lobes each</td></tr>
+									<tr><td>Ring pins</td><td>17, steel</td></tr>
+									<tr><td>Eccentricity</td><td>0.064"</td></tr>
+									<tr><td>Top plate</td><td>4.965" diameter</td></tr>
 									<tr><td>Bearings and pins</td><td>Purchased</td></tr>
+									<tr><td>CAD and CAM</td><td>Onshape and Fusion</td></tr>
+									<tr><td>Machine</td><td>Haas Super Mini Mill</td></tr>
 								</tbody>
 							</table>
 						</div>
